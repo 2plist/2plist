@@ -11,8 +11,13 @@
     },
     {
         "role": "helper",
-        "name": "Ketchup",
-        "link": "https://www.youtube.com/channel/UCdzFnJqHSRcjbjUBBV102Uw"
+        "name": "Aurorae",
+        "link": "https://www.youtube.com/channel/UCkOqvU16Q6bcM1f_oSiXTEw"
+    },
+    {
+        "role": "helper",
+        "name": "conski",
+        "link": "https://www.youtube.com/@conski_"
     },
     {
         "role": "helper",
@@ -21,13 +26,13 @@
     },
     {
         "role": "helper",
-        "name": "Aurorae",
-        "link": "https://www.youtube.com/channel/UCkOqvU16Q6bcM1f_oSiXTEw"
+        "name": "HazelSZL",
+        "link": "https://www.youtube.com/channel/UCqYHAcjwsZdFB7sb4Bpuqgw"
     },
     {
         "role": "helper",
-        "name": "Underground",
-        "link": "https://www.youtube.com/channel/UCo_NAxLhXAiYz9TZzw-fYjg"
+        "name": "Ketchup",
+        "link": "https://www.youtube.com/channel/UCdzFnJqHSRcjbjUBBV102Uw"
     },
     {
         "role": "helper",
@@ -36,8 +41,13 @@
     },
     {
         "role": "helper",
-        "name": "HazelSZL",
-        "link": "https://www.youtube.com/channel/UCqYHAcjwsZdFB7sb4Bpuqgw"
+        "name": "Underground",
+        "link": "https://www.youtube.com/channel/UCo_NAxLhXAiYz9TZzw-fYjg"
+    },
+    {
+        "role": "helper",
+        "name": "vapidf",
+        "link": "https://www.youtube.com/@vapidf"
     },
     {
         "role": "dev",
